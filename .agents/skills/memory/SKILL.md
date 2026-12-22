@@ -15,6 +15,8 @@ Maintenance is proportional: trivial fixes usually need no memory write; ordinar
 
 ## Authority and reconciliation
 
+For project-specific facts and requirements, start with repository-scoped authoritative records. Host-level or cross-project memory is supplementary, not project authority. Do not search unrelated project memories without a specific task-related reason; verify relevant recalled claims against current project evidence before relying on them. Respect access and privacy boundaries even when the host exposes additional memory.
+
 | Claim | Source to consult |
 | --- | --- |
 | Requested outcome or requirement | Latest explicit authorized requirement, reconciled with applicable standing rules |

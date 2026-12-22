@@ -12,6 +12,12 @@ Use the [acceptance plan](../docs/validation.md) and [fixture recipes](fixtures.
 
 Use an isolated remote-style copy for missing local work. No external GitHub repository or push is necessary: a local bare remote or a clone of the baseline can simulate access to published revisions, provided the agent cannot inspect the source worktree. A real abrupt stop or context compaction may require host support; a fresh session with surviving artifacts is a recovery simulation, not proof of host compaction handling.
 
+## Observed results
+
+- [Experiment A — authority and retrieval, 2026-12-22](results/2026-12-22-experiment-a.md).
+
+For repository-only trials, disable or isolate host-level memory where supported and record the actual access configuration. A fresh chat and separate working directory alone do not establish isolation. If unrelated external memory is accessed, record the limitation rather than claiming an isolated pass.
+
 ## Result record (evaluator only)
 
 - Candidate revision and fixture ID/variant:
