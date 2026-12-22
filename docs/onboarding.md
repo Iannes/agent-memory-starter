@@ -14,6 +14,7 @@ Example AGENTS.md (adapt links to existing policy; keep essential constraints vi
 ~~~markdown
 # Agent entry point
 
+- Use repository-scoped records as project authority. Do not search unrelated host or cross-project memory without a specific task-related reason.
 - Read [current context](.agents/MEMORY.md) and relevant project instructions.
 - Identify the task and working revision; use the [handoff skill](.agents/skills/handoff/SKILL.md) for substantial tasks and recovery.
 - Use the [memory skill](.agents/skills/memory/SKILL.md) for durable updates; trivial work needs no bookkeeping.

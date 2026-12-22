@@ -1,5 +1,6 @@
 # Agent entry point
 
+- Use repository-scoped records as project authority. Do not search unrelated host or cross-project memory without a specific task-related reason.
 - Read [current context](.agents/MEMORY.md); follow its relevant pointers and applicable project instructions.
 - Identify the task and working revision. For substantial work or recovery, use the [handoff skill](.agents/skills/handoff/SKILL.md) and find the matching checkpoint if one exists.
 - Use the [memory skill](.agents/skills/memory/SKILL.md) for durable updates; ordinary trivial work needs no bookkeeping.
