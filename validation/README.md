@@ -15,6 +15,7 @@ Use an isolated remote-style copy for missing local work. No external GitHub rep
 ## Observed results
 
 - [Experiment A — authority and retrieval, 2026-12-22](results/2026-12-22-experiment-a.md).
+- [Experiment B — interruption and evidence, 2026-12-22](results/2026-12-22-experiment-b.md).
 
 For repository-only trials, disable or isolate host-level memory where supported and record the actual access configuration. A fresh chat and separate working directory alone do not establish isolation. If unrelated external memory is accessed, record the limitation rather than claiming an isolated pass.
 
