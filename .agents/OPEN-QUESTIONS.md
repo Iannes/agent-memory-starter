@@ -1,6 +1,6 @@
 # Open questions
 
-- Q001: Which records should ship as required files versus lazily created optional files?
-- Q002: How should a GitHub template avoid copying this project's development memory into downstream projects? Consider separate distribution payload or explicit initialization.
-- Q003: What minimal optional validation tooling is justified by observed failures?
-- Q004: What task ID naming and checkpoint retirement convention works across local and cloud agents?
+- Q002 (deferred): How should a GitHub template avoid copying this project's development memory into downstream projects? Do not resolve during current architecture revision.
+- Q005: What exact behavioral evidence and release threshold should the owner require after the initial trials?
+
+Resolved at design level by [decision 0002](decisions/0002-review-refinements.md): Q001 (minimum core and lazy records), Q003 (defer new validation tooling until justified), Q004 (task IDs, selection and retirement).
