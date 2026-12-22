@@ -4,19 +4,19 @@ A portable, Git-native foundation for persistent project knowledge, agent learni
 
 **Agents are disposable. Project knowledge is not.**
 
-Status: revised architecture; not yet a validated starter template.
+Status: minimal starter candidate; behavioral validation and clean distribution remain pending.
 
-## Design
+## Start here
 
-- Markdown and Git as the dependency-free baseline.
-- Compact entry instructions and selective context retrieval.
-- Canonical knowledge, decisions, learning and task-scoped execution state.
-- Verify-before-write memory and proactive handoff procedures.
-- Minimal core, optional records created only when useful, and evidence-driven guardrails.
+Use the [onboarding guide](docs/onboarding.md) to adopt the two canonical skills, a short agent entry point and a compact current-context record in a new or existing Git repository. The guide deliberately copies only reusable files; do not generate a repository from this development tree as-is.
 
-Start with the [architecture](docs/architecture.md), [memory skill](.agents/skills/memory/SKILL.md), [handoff skill](.agents/skills/handoff/SKILL.md) and [acceptance plan](docs/validation.md). This repository uses an initial version of its own protocol during development.
+- [Memory skill](.agents/skills/memory/SKILL.md) — retrieve and retain evidence-backed knowledge.
+- [Handoff skill](.agents/skills/handoff/SKILL.md) — preserve and recover task state.
+- [Record examples](docs/record-examples.md) — optional records, created only when useful.
+- [Architecture](docs/architecture.md) — design and canonical ownership.
+- [Behavioral acceptance plan](docs/validation.md) and [fixture setup](validation/README.md) — independent trials.
 
-No model, hosted service, MCP server, embedding database or native skill loader is required. Recovery depends on surviving accessible evidence; remote agents cannot magically retrieve unpushed local work or unsaved information.
+No model, hosted service, MCP server, embedding database or native skill loader is required. Recovery depends on surviving accessible evidence; remote agents cannot retrieve inaccessible unpushed work or unsaved information. Markdown is guidance, not a security boundary.
 
 ## License
 
