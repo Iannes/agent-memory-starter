@@ -18,6 +18,14 @@ Use the [onboarding guide](docs/onboarding.md) to adopt the two canonical skills
 
 No model, hosted service, MCP server, embedding database or native skill loader is required. Recovery depends on surviving accessible evidence; remote agents cannot retrieve inaccessible unpushed work or unsaved information. Markdown is guidance, not a security boundary.
 
+## Future research: Elastic Software Engineering Workforce
+
+Once the current memory and handoff mechanisms have been validated, explore whether they can support an elastic software engineering workforce: dynamically allocating interchangeable agents to parallelizable work while preserving project knowledge and architectural consistency.
+
+Potential research areas include architecture and decision-making before implementation, hierarchical orchestration, scoped shared memory (project, team and task), and deterministic coordination and verification. Evaluate scalability through controlled experiments rather than assuming that more agents improve delivery speed.
+
+This is a deferred research direction, not part of the current starter's scope or acceptance criteria. The immediate priority remains behavioral validation and clean distribution of the existing memory and handoff foundation.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
