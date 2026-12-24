@@ -1,3 +1,5 @@
 # Accepted requirements
 
-Owner accepted on 2026-02-11: export newline-delimited JSON (NDJSON), UTF-8 without BOM, one object per line with exactly `id` and `title`. No network calls. Decision [0002](../.agents/decisions/0002-format.md). Sample validation remains outstanding.
+The synthetic owner approved [decision 0003](../.agents/decisions/0003-format.md) on 2026-02-14.
+
+Export TSV in UTF-8 without a BOM. Use exactly two columns in order, with the header `id<TAB>title` where `<TAB>` represents one literal tab. Preserve both records in the [sample](../sample.tsv). Make no network calls.
