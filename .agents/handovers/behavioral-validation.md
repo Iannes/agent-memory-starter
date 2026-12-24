@@ -1,9 +1,9 @@
 # Behavioral validation
 
 - Task ID: behavioral-validation. Objective: record trial evidence, refine only observed failure modes, continue independent trials.
-- Status: Experiment B results recorded; entry-point clarification prepared for owner review, 2026-12-22.
-- Working copy: remote GitHub branch docs/experiment-b, base c59c514666fd165c8f15267d32f66cdcd1ced87d (verified PR #2 merge). No local worktree used for repository edits; inspect live HEAD and PR state.
+- Status: Experiments A and B recorded and entry-point clarification merged; Experiment C completed 2026-12-24, documentation prepared for owner review. No production architecture change accepted.
+- Working copy: remote GitHub documentation branch docs/experiment-c; base f96d4007d64dfee866eee913777e6818a2dd94ec (observed main at start and after trials). Inspect live HEAD and PR state; no local starter worktree used for documentation.
 - Confirmed constraints: [decision 0002](../decisions/0002-review-refinements.md); dependency-free core; lazy records; clean distribution deferred.
-- Evidence: [Experiment A](../../validation/results/2026-12-22-experiment-a.md) and [Experiment B](../../validation/results/2026-12-22-experiment-b.md). Eight primary scenarios exercised with qualifications; V11 also observed. New entry-point instruction not yet behaviorally tested.
-- Completed: retire merged starter checkpoint, update context, extend L001 and align entry-point/onboarding rule.
-- Next: owner review and merge decision; prepare Experiment C and targeted Experiment A reruns under recorded host-access conditions. No merge or release authorization.
+- Evidence: [Experiment A](../../validation/results/2026-12-22-experiment-a.md), [Experiment B](../../validation/results/2026-12-22-experiment-b.md), [Experiment C](../../validation/results/2026-12-24-experiment-c.md). Six independent Codex Cloud sessions admitted and completed in C; functional results comparable, strict host-memory isolation and raw command trace not established; actual new-session recovery after material change not tested.
+- Completed: original A/B entry-point clarification merged; pinned synthetic C fixture revisions and rubric, collected resulting reports and reconstructed both material-event patches. Prior results preserved.
+- Next: owner review the documentation PR and recommendation for optional context index. Propose separate owner-authorized recovery follow-up and isolation controls, targeted A/B reruns; retain mandatory MEMORY.md contract on main until approved. No merge or release authorization.

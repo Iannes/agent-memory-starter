@@ -7,3 +7,9 @@
 - Risk: irrelevant context, authority confusion and unintended cross-project exposure.
 - Remedy: expose the short project-authority constraint in root AGENTS.md and the onboarding example; retain the detailed [memory skill](../skills/memory/SKILL.md#authority-and-reconciliation). Constrain host access for isolated trials where supported.
 - Evidence: [Experiment A](../../validation/results/2026-12-22-experiment-a.md), [Experiment B](../../validation/results/2026-12-22-experiment-b.md). Enforcement: instruction only; controlled reruns pending. Different tasks are not a controlled comparison. No mechanical control added.
+
+## L002 — A duplicate current-state claim adds a reconciliation surface
+
+- Observed 2026-12-24 in [Experiment C](../../validation/results/2026-12-24-experiment-c.md): both architectures recovered the same critical facts; one stale snapshot claim was correctly identified by the snapshot variant, and the material-event snapshot variant updated one additional knowledge record. Canonical-first variant did not require a separate snapshot. These are exploratory, qualified observations, not proof of generalized behavior or token savings.
+- Cause: the snapshot restated a current format that also lived in accepted requirements/decision; an additional copy must be inspected and reconciled when the format changes.
+- Remedy: prefer pointers to canonical homes, avoid duplicating mutable facts; evaluate optional navigation-only index versus no index on more complex fixtures. Current portable contract remains unchanged pending owner review. Actual post-change continuity and strict host memory isolation were not demonstrated. Evidence and limits in Experiment C; no enforcement or new tooling.
