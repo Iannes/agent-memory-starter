@@ -1,6 +1,6 @@
 # Architecture
 
-Status: revised design baseline approved for incorporation on 2026-12-22; implementation, packaging and behavioral validation remain pending.
+Status: revised design baseline approved for incorporation on 2026-12-22; minimal starter implemented; packaging and full behavioral validation remain pending. The accepted portable contract is unchanged.
 
 ## Intent
 
