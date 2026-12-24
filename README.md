@@ -4,7 +4,7 @@ A portable, Git-native foundation for persistent project knowledge, agent learni
 
 **Agents are disposable. Project knowledge is not.**
 
-Status: minimal starter candidate; behavioral validation and clean distribution remain pending.
+Status: minimal starter candidate; behavioral validation in progress (Experiments A, B and [C](validation/results/2026-12-24-experiment-c.md) recorded with qualifications), clean distribution pending. Current architecture remains unchanged pending owner review.
 
 ## Start here
 
