@@ -1,9 +1,3 @@
 # Learnings
 
-## L001 — Scope retrieval to the current project
-
-- Observed 2026-12-22: two Experiment A sessions searched native host memory; one retrieved unrelated project records. In Experiment B, all three sessions retrieved unrelated host records despite installation of the revised memory skill. All five functional reports remained correct.
-- Cause: host memory was accessible and retrieval was not limited to project-relevant records. Experiment B agents explicitly read handoff, not memory; the precise host instruction or configuration responsible is unknown. A constraint in a selectively loaded skill may not be visible before retrieval.
-- Risk: irrelevant context, authority confusion and unintended cross-project exposure.
-- Remedy: expose the short project-authority constraint in root AGENTS.md and the onboarding example; retain the detailed [memory skill](../skills/memory/SKILL.md#authority-and-reconciliation). Constrain host access for isolated trials where supported.
-- Evidence: [Experiment A](../../validation/results/2026-12-22-experiment-a.md), [Experiment B](../../validation/results/2026-12-22-experiment-b.md). Enforcement: instruction only; controlled reruns pending. Different tasks are not a controlled comparison. No mechanical control added.
+L01: Streaming parsers can reject multiline cells; use a representative local multi-line fixture before accepting a new transport. Evidence: synthetic exercise 2026-02-11. No automated infrastructure adopted.
