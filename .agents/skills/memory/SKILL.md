@@ -7,7 +7,7 @@ description: Retrieve, verify, retain and reconcile durable project knowledge wi
 
 ## Retrieve and decide whether to write
 
-Read the project entry point and compact current context. Follow relevant pointers; search existing records before asking for repeated information. Refresh critical constraints when plans change, context is lost, or consequential work begins. If access is missing, report what cannot be verified.
+Read the project entry point and follow its relevant pointers to canonical records; search existing records before asking for repeated information. Refresh critical constraints when plans change, context is lost, or consequential work begins. If access is missing, report what cannot be verified.
 
 Write only information worth recovering later that has no better authoritative home. Routine code changes and ordinary chronology belong in Git. Preserve costly-to-reconstruct observations, rejected alternatives, rationale and useful lessons. Do not copy full logs or transcripts.
 
@@ -40,7 +40,7 @@ Recency alone does not establish authority. A newer proposal cannot override an 
 
 Routine observations may be recorded within authorized work. Distinguish observed facts, owner-reported facts, inferred conclusions, proposals and accepted decisions. Acceptance requires appropriate authority. Maintain one current statement per requirement; replace superseded current text, preserve meaningful rationale and link from summaries or checkpoints. An accepted requirement first mentioned in a checkpoint belongs in its canonical home, not just the checkpoint.
 
-Keep MEMORY.md a compact navigation aid. Add dated events only if information would be costly to reconstruct; use existing trackers for task status. Create optional records lazily. Record reusable lessons with cause, evidence and remedy; promote confirmed rules to existing policy or reliable tests/checks when warranted, keeping a separate lesson only if its evidence adds value. Do not add tooling for hypothetical failures.
+If a context index exists, keep it a compact navigation aid; no separate snapshot is required. Add dated events only if information would be costly to reconstruct; use existing trackers for task status. Create optional records lazily. Record reusable lessons with cause, evidence and remedy; promote confirmed rules to existing policy or reliable tests/checks when warranted, keeping a separate lesson only if its evidence adds value. Do not add tooling for hypothetical failures.
 
 ## Boundaries
 
