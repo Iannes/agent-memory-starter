@@ -16,7 +16,7 @@ Use an isolated remote-style copy for missing local work. No external GitHub rep
 
 - [Experiment A — authority and retrieval, 2026-12-22](results/2026-12-22-experiment-a.md).
 - [Experiment B — interruption and evidence, 2026-12-22](results/2026-12-22-experiment-b.md).
-- [Experiment C — snapshot versus canonical-first, 2026-12-24](results/2026-12-24-experiment-c.md); [protocol](results/2026-12-24-experiment-c-protocol.md), [synthetic evidence](results/2026-12-24-experiment-c-artifacts.md). Six independent sessions; qualified results; no architecture decision enacted.
+- [Experiment C — snapshot versus canonical-first, 2026-12-24](results/2026-12-24-experiment-c.md); [protocol](results/2026-12-24-experiment-c-protocol.md), [synthetic evidence](results/2026-12-24-experiment-c-artifacts.md). Six independent sessions; qualified results; no architecture decision enacted. [Independent review](results/2026-12-24-experiment-c-review.md) corroborates artifact consistency and records decision gates.
 
 For repository-only trials, disable or isolate host-level memory where supported and record the actual access configuration. A fresh chat and separate working directory alone do not establish isolation. If unrelated external memory is accessed, record the limitation rather than claiming an isolated pass.
 
