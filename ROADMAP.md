@@ -9,9 +9,9 @@ The minimal Git-native starter and memory/handoff skills are implemented. Experi
 ## Architecture refinement
 
 - Independent review of Experiment C returned: [review](validation/results/2026-12-24-experiment-c-review.md), [issue #7](https://github.com/Iannes/agent-memory-starter/issues/7). Preserve the missing dated-memory assertion and evidence/isolation qualifications.
-- Design and run owner-authorized fresh-session recovery from verified transferred post-change artifacts.
-- Compare a navigation-only context index, mandatory snapshot and canonical-first approach on larger representative fixtures; predeclare assertions and avoid reusing exposed answers.
-- Present an architectural decision proposal with evidence, costs, risks and onboarding implications. Retain the current contract until owner approval.
+- The [Experiment C follow-ups](validation/results/2026-12-25-experiment-c-followups.md) cover recovery from reconstructed synthetic transfers and a three-way read-only navigation comparison. Recovery from an original live worktree remains unverified.
+- Open questions include discovery with weaker navigation, maintenance after a material change across all three variants, and V12 scaling with matched small and expanded histories.
+- Use the [context navigation proposal #12](https://github.com/Iannes/agent-memory-starter/issues/12) for owner review. The compact snapshot remains mandatory unless the owner approves a change.
 
 ## Reliability and portability
 
