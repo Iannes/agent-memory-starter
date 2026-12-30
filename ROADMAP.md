@@ -25,10 +25,8 @@ Use the [behavioral acceptance plan](docs/validation.md). Prioritize unresolved 
 
 Resolve Q002 (clean distribution) and Q005 (release acceptance threshold) in [open questions](.agents/OPEN-QUESTIONS.md). Test clean adoption independently; ensure development notes, experimental fixtures and pilot governance do not ship as template defaults. Propose a release only after documented acceptance and owner review.
 
-## Deferred research
+## Planning after discovery
 
-[Research #16](https://github.com/Iannes/agent-memory-starter/issues/16) depends on accepted discovery and a validated foundation. Stage A studies how to separate unresolved decisions from implementation dependencies and divide the roadmap into testable increments. Stage B depends on Stage A and studies demand-driven workforce allocation for ready, authorized work within budget and review capacity. Both stages are research only. Adoption requires separate owner approval and validation.
+[Issue #16](https://github.com/Iannes/agent-memory-starter/issues/16) began as research only. Separate owner authorization covers a bounded [Stage A integration](docs/post-discovery.md) for review after #15. Link accepted outcomes to specs, decision maps where needed and approved dependent slices. Independent [workflow validation](validation/post-discovery.md) and owner review remain pending. Foundation and release gates above still apply.
 
-The owner-approved seven-day [autonomous development pilot](docs/development/orchestration.md) is activated via [issue #6](https://github.com/Iannes/agent-memory-starter/issues/6); consult the issue for live progress. It tests development coordination using the existing foundation and introduces no runtime dependency.
-
-Evidence before architectural commitment; canonical records before duplicated summaries; proportional documentation and owner control.
+Stage B workforce allocation stays deferred under #16. The [seven-day pilot](https://github.com/Iannes/agent-memory-starter/issues/6) has concluded without extension.

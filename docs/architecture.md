@@ -14,6 +14,8 @@ No agent runtime, mandatory service, embeddings, provider-specific configuration
 
 The complete Starter begins with mandatory owner-facing [requirements discovery](requirements-discovery.md), canonical product documentation and explicit owner acceptance before implementation planning. Memory and handoff remain independently reusable primitives; they do not substitute for initial alignment. Established projects reuse accepted records and reopen discovery only for material changes or unresolved intent. This owner-approved extension preserves the existing memory architecture; behavioral validation is pending.
 
+[Planning after acceptance](post-discovery.md) keeps the product definition authoritative, maps unresolved decisions separately from implementation dependencies and leaves status in the configured tracker. These optional invocations introduce no additional mandatory memory records.
+
 ## Minimum portable contract
 
 - A discoverable entry point (AGENTS.md), concise current-context route (.agents/MEMORY.md), and linked memory and handoff procedures under .agents/skills/.

@@ -20,6 +20,7 @@ Use an isolated remote-style copy for missing local work. No external GitHub rep
 - [Experiment C follow-ups — transfer recovery and three-way navigation control, 2026-12-25](results/2026-12-25-experiment-c-followups.md). Recovery from reconstructed synthetic artifacts was qualified by Indigo’s missed historical rationale. Recovery from an original live worktree remains unverified.
 
 For repository-only trials, disable or isolate host-level memory where supported and record the actual access configuration. A fresh chat and separate working directory alone do not establish isolation. If unrelated external memory is accessed, record the limitation rather than claiming an isolated pass.
+- [Post-discovery planning](results/2026-12-30-post-discovery.md) — qualified offline exercise with controller confirmations. Human-participant V20 remains pending.
 
 ## Result record (evaluator only)
 

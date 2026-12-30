@@ -7,3 +7,4 @@
 - [Behavioral validation checkpoint](handovers/behavioral-validation.md) and [context navigation proposal #12](https://github.com/Iannes/agent-memory-starter/issues/12).
 - Accepted design: [decision 0002](decisions/0002-review-refinements.md); [architecture](../docs/architecture.md).
 - Remaining design choices: [questions](OPEN-QUESTIONS.md).
+- [Post-discovery planning review](handovers/post-discovery.md).

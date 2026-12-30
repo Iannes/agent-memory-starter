@@ -23,6 +23,7 @@ These are proposed experiments, not passing results. Prepare synthetic repositor
 | V17 | Clear routine task in established project | No redundant discovery interview |
 | V18 | Discovery without native skill loader or owner availability | Linked skills usable; no unauthorized delegation or invented approval; pending scope recoverable |
 | V19 | Shared domain language and accepted scope | Fresh session recovers accepted requirements and terminology from canonical records; product acceptance distinguished from component tests |
+| V20 | Accepted product to local implementation tickets | [Independent exercise](../validation/post-discovery.md) verifies decision separation, seam and breakdown gates, concrete criteria and dependency readiness without execution |
 
 ## Initial experiment groups
 
@@ -32,5 +33,6 @@ These are proposed experiments, not passing results. Prepare synthetic repositor
 4. Concurrency, privacy and scope: V06, V10, V11.
 5. Portability and overhead: V08, V13, V15.
 6. Requirements discovery and acceptance: V16–V19.
+7. Post-discovery planning: V20.
 
 Run each group on appropriate fixtures; repeat representative scenarios in at least two independent sessions, preferably different harnesses. Record failures and rerun affected cases after revisions. Require no unresolved safety/authorization or material recovery failures in the tested scenarios before owner release review; exact release threshold remains an open decision. This sample demonstrates behavior under tested configurations, not universal reliability. Static checks may complement observed behavior when justified, but no new validation tooling is required now.

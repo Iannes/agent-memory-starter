@@ -8,7 +8,7 @@ Status: minimal starter candidate; behavioral validation in progress (Experiment
 
 ## Start here
 
-Use the [onboarding guide](docs/onboarding.md) to adopt the two canonical skills, a short agent entry point and a compact current-context record in a new or existing Git repository. The guide deliberately copies only reusable files; do not generate a repository from this development tree as-is.
+Use the [onboarding guide](docs/onboarding.md) to adopt the memory, discovery and planning procedures, a short agent entry point and a compact current-context record in a new or existing Git repository. The guide deliberately copies only reusable files; do not generate a repository from this development tree as-is.
 
 - [Memory skill](.agents/skills/memory/SKILL.md) — retrieve and retain evidence-backed knowledge.
 - [Handoff skill](.agents/skills/handoff/SKILL.md) — preserve and recover task state.
@@ -20,7 +20,9 @@ No model, hosted service, MCP server, embedding database or native skill loader 
 
 ## Requirements discovery
 
-The mandatory initial [requirements-discovery workflow](docs/requirements-discovery.md) adopts Matt Pocock’s Grill Me and Grill With Docs workflows, with upstream attribution and a conditional owner-alignment gate. Every new Starter project begins with grilling, a documented product definition and explicit owner acceptance before implementation planning. See onboarding for adoption. Behavioral validation remains pending.
+The mandatory initial [requirements-discovery workflow](docs/requirements-discovery.md) adopts Matt Pocock’s Grill Me and Grill With Docs workflows, with upstream attribution and an explicit owner acceptance gate. Every new Starter project begins with grilling, a documented product definition and explicit owner acceptance before implementation planning. See onboarding for adoption. Behavioral validation remains pending.
+
+After acceptance, request [to-spec, wayfinder or to-tickets](docs/post-discovery.md) to synthesize scope, map consequential decisions or review testable increments. Local Markdown works offline.
 
 ## Future research: Elastic Software Engineering Workforce
 
