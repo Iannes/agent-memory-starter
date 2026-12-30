@@ -20,6 +20,8 @@ Record agreed requirements in existing canonical requirements docs or tracker; u
 
 Before planning, committing to or delegating implementation, verify explicit owner acceptance of the affected scope. Give implementers and independent reviewers the accepted requirements reference and acceptance criteria. Material changes reopen discovery for the affected scope. Component validation does not substitute for product acceptance; verify the intended workflow before declaring completion. No new runtime, tracker, mandatory empty document, or automatic schedule is introduced.
 
+After acceptance, see [post-discovery planning](post-discovery.md) for user-invoked specification, decision mapping and ticket breakdown.
+
 ## Validation
 
 Behavioral tests are proposed, not executed: ambiguous product prompt blocks implementation pending owner answers; well-defined routine fix bypasses interview; no native skill loader follows links; unavailable owner or delegation does not fabricate approval; accepted terms and decisions survive fresh-session recovery without duplicate canonical records. Independent review is required before release.
