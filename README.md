@@ -20,7 +20,7 @@ No model, hosted service, MCP server, embedding database or native skill loader 
 
 ## Requirements discovery
 
-The [requirements-discovery extension](docs/requirements-discovery.md) adopts Matt Pocock’s Grill Me and Grill With Docs workflows, with upstream attribution and a conditional owner-alignment gate. See onboarding for selective adoption. Behavioral validation remains pending.
+The mandatory initial [requirements-discovery workflow](docs/requirements-discovery.md) adopts Matt Pocock’s Grill Me and Grill With Docs workflows, with upstream attribution and a conditional owner-alignment gate. Every new Starter project begins with grilling, a documented product definition and explicit owner acceptance before implementation planning. See onboarding for adoption. Behavioral validation remains pending.
 
 ## Future research: Elastic Software Engineering Workforce
 
