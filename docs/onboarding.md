@@ -39,6 +39,10 @@ Delete unused placeholders. This file is a navigation aid, not a second README, 
 
 Inspect existing agent instructions, documentation, ADRs, issue trackers and worktree before editing. Keep their authoritative locations. Add only missing procedures or adapt existing ones; merge a few navigation links into AGENTS.md rather than replacing project guardrails. Reuse an existing compact context record if suitable, and tell agents where it lives. Reconcile conflicting guidance and obtain approval for substantive policy changes. Do not migrate all history or create empty ledgers.
 
+## Requirements discovery extension
+
+For projects adopting the discovery workflow, copy the four skill directories `grill-me`, `grill-with-docs`, `grilling`, `domain-modeling` (including companion formats), `.agents/skills/UPSTREAM-GRILLING.md` and `docs/requirements-discovery.md`. Add a link to the policy in AGENTS.md. Preserve existing canonical requirements and decision locations. No plugin or native skill loader is required. The two-skill memory/handoff minimum remains available for projects not adopting this extension.
+
 ## First task and later maintenance
 
 Use a normal task request. For work that is costly to interrupt, create a task checkpoint following the handoff skill; use a stable issue ID or slug. Record significant accepted decisions and otherwise costly-to-reconstruct knowledge under the memory skill. See [record examples](record-examples.md). Skip memory writes for trivial tasks unless they uncover useful durable knowledge. Retire completed checkpoints and remove active pointers. If a failure recurs, consider an existing test or other cheap enforceable guardrail.
