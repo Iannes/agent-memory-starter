@@ -18,6 +18,10 @@ Use the [onboarding guide](docs/onboarding.md) to adopt the two canonical skills
 
 No model, hosted service, MCP server, embedding database or native skill loader is required. Recovery depends on surviving accessible evidence; remote agents cannot retrieve inaccessible unpushed work or unsaved information. Markdown is guidance, not a security boundary.
 
+## Requirements discovery
+
+The mandatory initial [requirements-discovery workflow](docs/requirements-discovery.md) adopts Matt Pocock’s Grill Me and Grill With Docs workflows, with upstream attribution and a conditional owner-alignment gate. Every new Starter project begins with grilling, a documented product definition and explicit owner acceptance before implementation planning. See onboarding for adoption. Behavioral validation remains pending.
+
 ## Future research: Elastic Software Engineering Workforce
 
 Once the current memory and handoff mechanisms have been validated, explore whether they can support an elastic software engineering workforce: dynamically allocating interchangeable agents to parallelizable work while preserving project knowledge and architectural consistency.
