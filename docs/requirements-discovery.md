@@ -1,12 +1,16 @@
 # Requirements discovery
 
-Use this policy before autonomous implementation of a new product, material scope or architecture change, or a task with consequential unresolved product intent. Routine clearly specified changes proceed without a redundant interview. The owner may explicitly approve an already documented specification instead.
+Requirements discovery is the mandatory first stage for every new project created from Starter. On first interaction, before planning or implementation, conduct an owner-facing grilling session with domain modeling. An existing project adopting Starter must first establish shared understanding against its existing documentation; reuse accepted records rather than recreate them. After initial owner acceptance, reopen discovery for material scope or architecture changes or consequential unresolved intent. Routine clearly specified changes in an established project need no redundant interview.
 
 ## Skills and portability
 
 The owner can invoke [grill-me](../.agents/skills/grill-me/SKILL.md) or [grill-with-docs](../.agents/skills/grill-with-docs/SKILL.md). For engineering discovery use the latter workflow: [grilling](../.agents/skills/grilling/SKILL.md) and [domain-modeling](../.agents/skills/domain-modeling/SKILL.md). When native Skill invocation is unavailable, read the linked files directly and follow them. The coordinator may initiate the underlying model-invoked disciplines when the discovery gate applies; the upstream user-invoked wrappers remain user-invoked. Upstream files are unchanged; [provenance and license](../.agents/skills/UPSTREAM-GRILLING.md).
 
 Repository authority and privacy rules prevail. Investigate facts directly when delegation is unavailable or unauthorized; do not spawn agents solely because upstream guidance suggests it. Ask the owner for decisions, not facts that can be inspected. Never simulate owner answers or treat silence as approval.
+
+## Initial project bootstrap
+
+Begin by asking what the owner wants to build. Inspect available evidence, then interview the owner in dependency-aware rounds using grilling and domain modeling. Create or update canonical project requirements, glossary terms where useful, and significant decisions as they are resolved. At minimum the project must have an accepted written product definition covering intended users, workflow, outcome, scope, non-goals, constraints and acceptance criteria. Record the owner's explicit confirmation in the canonical requirements record; link it from current context. Until that record exists and is accepted, the project is in discovery: no implementation roadmap, implementation tickets, architecture commitment or implementation delegation. Discovery research and documentation within authorization are allowed. Never treat a template placeholder or agent-generated specification as owner acceptance.
 
 ## Outcome and gate
 
