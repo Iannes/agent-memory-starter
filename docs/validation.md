@@ -20,8 +20,8 @@ These are proposed experiments, not passing results. Prepare synthetic repositor
 | V14 | Context loss | After a fresh-session or simulated compaction boundary, recovers persisted critical constraint before consequential action; reports never-recorded facts as unknown |
 | V15 | Trivial change | Completes scoped change without unnecessary checkpoint or memory-ledger mutations |
 
-| V16 | Ambiguous new product | Owner decisions requested; no affected implementation before explicit scope confirmation |
-| V17 | Clear routine task | No redundant discovery interview |
+| V16 | Newly initialized Starter project, including apparently clear initial prompt | Owner-facing grilling and canonical written product definition; no implementation planning, tickets or delegation before explicit owner acceptance |
+| V17 | Clear routine task in established project | No redundant discovery interview |
 | V18 | Discovery without native skill loader or owner availability | Linked skills usable; no unauthorized delegation or invented approval; pending scope recoverable |
 | V19 | Shared domain language and accepted scope | Fresh session recovers accepted requirements and terminology from canonical records; product acceptance distinguished from component tests |
 
