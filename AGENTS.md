@@ -11,7 +11,7 @@
 
 ## Requirements discovery
 
-- Follow [requirements discovery](docs/requirements-discovery.md) before ambiguous new products or material scope/architecture changes. Obtain owner-confirmed product intent before affected implementation or delegation; routine clear tasks need no interview.
+- Follow [requirements discovery](docs/requirements-discovery.md). Every newly initialized project starts with mandatory owner-facing grilling and documented product acceptance before planning or implementation. Established projects reopen discovery for material changes or unresolved intent; routine clear tasks need no repeated interview.
 
 ## Public record dates and privacy
 
